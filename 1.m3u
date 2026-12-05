@@ -132,7 +132,7 @@ https://dll.biamusic.ir/Video/Artist/Ahmad%20Saeedi/Ahmad%20Saeedi%20-%20Moon%20
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/182px-Telegram_2019_Logo.svg.png " group-title="IRANIAN TV",@ipsatnews
 https://dl.viditor.net/uploads/projects/2024/01/3683_50146266_nebula-logo/View/postVideo.mp4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",IRAN INTERNATIONAL AUTO
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87:Iran_International_logo_2021.svg" group-title="IRANIAN TV",IRAN INTERNATIONAL AUTO
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",IRAN INTERNATIONAL 240P
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index_8.m3u8
@@ -154,8 +154,10 @@ https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0480.m3u8
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0720.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",VOA PERSIAN 1080P
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_1080.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",VOA PERSIAN AutoP
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87:VOA_logo_(Tricolor).svg " group-title="IRANIAN TV",VOA PERSIAN AutoP
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/MBC_Persia.jpg" group-title="IRANIAN TV",MBC PERSIA 240P
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/manifest/video/288p350kbps/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",MOJ TV
 https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",IRAN FILM
@@ -300,6 +302,8 @@ https://turkhls.persiana.live/hls/stream.m3u8
 https://setmixhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg " group-title="IRANIAN TV",PERSIANA TEEN
 https://teenhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg " group-title="IRANIAN TV",PERSIANA TEEN LINK 2
+https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="  " group-title="IRANIAN TV",Moalem
 https://4muhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="IRANIAN TV", NAVID TV
@@ -312,8 +316,6 @@ https://hls.ravitv.com/hls/stream.m3u8
 https://divanhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/7/77/Radio_javan_official_logo.png/250px-Radio_javan_official_logo.png" group-title="IRANIAN TV",RADIO JAVAN HD vpn
 https://rjtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/7/77/Radio_javan_official_logo.png/250px-Radio_javan_official_logo.png" group-title="IRANIAN TV",RADIO JAVAN HD
-
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87:PMC_Music_Logo.png" group-title="IRANIAN TV",PMC HD
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://fa.wikipedia.org/wiki/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87:PMC_Music_Logo.png" group-title="IRANIAN TV",PMC ROYALE HD
