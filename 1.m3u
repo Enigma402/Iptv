@@ -135,11 +135,11 @@ https://dl.viditor.net/uploads/projects/2024/01/3683_50146266_nebula-logo/View/p
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL AUTO
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 240P
-https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index_8.m3u8
+https://live.playstop.me/1816184091/chunklist_b341000.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 360P
-https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index_9.m3u8
+https://live.playstop.me/1816184091/chunklist_b806000.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 720P
-https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index_10.m3u8
+https://live.playstop.me/1816184091/chunklist_b1196000.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 576P LINK3
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL-avc1_400000=10000.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png  " group-title="IRANIAN TV",IRAN INTERNATIONAL 1080P
