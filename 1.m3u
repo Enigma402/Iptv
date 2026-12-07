@@ -329,67 +329,67 @@ https://familyhls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://4utv.tv/wp-content/uploads/2020/09/Asset-1@3xdf.png " group-title="IRANIAN TV",IRAN RE...TV
 https://bravoohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM Classic
-https://northtelecom.b-cdn.net/GEMCLASSIC/1_1001_Video.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787330.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM SERIES+
-http://185.170.142.19:8080/GEMSERIES%2BHD/1_1001_Video.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787343.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM SERIES
-https://northtelecom.b-cdn.net/GEMSERIES%2BHD/1_1001_Video.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787342.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM RUBIX
-https://northtelecom.b-cdn.net/GEMSERIES/1_1001_Video.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787337.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM RUBIX+
-http://185.170.142.19:8080/RUBIX%2BHD/1_1001_Video.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787323.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM ONYX
-http://185.170.142.19:8080/ONYXHD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787326.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM COMEDY
-http://185.170.142.19:8080/GEMCOMEDY.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787329.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM RIVER+
-http://185.170.142.19:8080/RIVER%2BHD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787328.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM RIVER
-http://185.170.142.19:8080/RIVER.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787338.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM MIFA
-http://185.170.142.19:8080/MIFAMUSICHD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787320.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM MIFA+
-
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787334.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM MODERN
-http://185.170.142.19:8080/MODERNECONOMY.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM DRAMA+
-http://185.170.142.19:8080/GEMDRAMA%2BHD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787344.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM DRAMA
-http://185.170.142.19:8080/GEMDRAMA.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787327.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM BOLLYWOOD
-http://185.170.142.19:8080/GEMBOLLYWOOD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787335.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM TV
-http://185.170.142.19:8080/GEMTV.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM PLUS TV 
-http://185.170.142.19:8080/GEMTV%2BHD/1_1001_Video.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM DOCUMEN...
-http://185.170.142.19:8080/GEMDOCUMENTARYHD.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM NATURE
 http://185.170.142.19:8080/GEMNATURESD.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM JUNIOR
-http://185.170.142.19:8080/GEMJUNIOR.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787348.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM KIDS
-http://185.170.142.19:8080/GEMKIDS.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787357.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM FOOD
-http://185.170.142.19:8080/GEMFOOD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787339.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM FIT
-http://185.170.142.19:8080/GEMFIT.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM PIXEL
 http://185.170.142.19:8080/GEMPIXEL.m3u8
 #EXTINF:-1 tvg-id="" "" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM FILM
-http://185.170.142.19:8080/GEMFILM.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787340.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM LIFE
-http://185.170.142.19:8080/GEMLIFESD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787341.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM SPORTS HD
 http://185.170.142.19:8080/GEMSPORTHD.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM SPORTS SD
-http://185.170.142.19:8080/GEMSPORTSD.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM SPORTS 2
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787331.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM Music
 http://185.170.142.19:8080/GEMMUSIC.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM WORLD CUP
 http://185.170.142.19:8080/GEMMIFA%2BHD.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM INTRETAI...
-http://185.170.142.19:8080/GEMENTERTAINMENTSD.m3u8
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787332.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM AZ
 http://185.170.142.19:8080/GEMAZ.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="IRANIAN TV",GEM 24B
