@@ -132,17 +132,17 @@ https://dll.biamusic.ir/Video/Artist/Ahmad%20Saeedi/Ahmad%20Saeedi%20-%20Moon%20
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/1280px-Telegram_2019_Logo.svg.png" group-title="IRANIAN TV",@ipsatnews
 https://dl.viditor.net/uploads/projects/2024/01/3683_50146266_nebula-logo/View/postVideo.mp4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL AUTO
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png?utm_source=fa.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="IRANIAN TV",IRAN INTERNATIONAL AUTO
 https://d234zyvf3b6a4t.cloudfront.net/out/v1/abe3211a88b84dafa7a48b8fb2678895/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 240P
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png?utm_source=fa.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="IRANIAN TV",IRAN INTERNATIONAL 240P
 https://live.playstop.me/1816184091/chunklist_b341000.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 360P
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png?utm_source=fa.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="IRANIAN TV",IRAN INTERNATIONAL 360P
 https://live.playstop.me/1816184091/chunklist_b806000.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 720P
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png?utm_source=fa.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="IRANIAN TV",IRAN INTERNATIONAL 720P
 https://live.playstop.me/1816184091/chunklist_b1196000.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png" group-title="IRANIAN TV",IRAN INTERNATIONAL 576P LINK3
-https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL-avc1_400000=10000.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png  " group-title="IRANIAN TV",IRAN INTERNATIONAL 1080P
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png?utm_source=fa.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="IRANIAN TV",IRAN INTERNATIONAL 720P LINK3
+https://hls.irantv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Iran_International_logo_2021.svg/1280px-Iran_International_logo_2021.svg.png?utm_source=fa.wikipedia.org&utm_campaign=parser&utm_content=thumbnail  " group-title="IRANIAN TV",IRAN INTERNATIONAL 1080P
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL-avc1_2500000=10002.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png" group-title="IRANIAN TV",VOA PERSIAN 240P
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0240.m3u8
