@@ -186,7 +186,7 @@ https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIO
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0240.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png" group-title="IRANIAN TV",VOA PERSIAN 360P
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0360.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png  " group-title="RANIAN TV",VOA PERSIAN 480P
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png" group-title="IRANIAN TV",VOA PERSIAN 480P
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0480.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png" group-title="IRANIAN TV",VOA PERSIAN 720P
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0720.m3u8
