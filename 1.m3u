@@ -144,17 +144,6 @@ https://familyhls.persiana.live/hls/stream.m3u8
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana 4 Turk HD
 https://divanhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 1 VPN
-https://cp11.adabmedia.com/hls2/persiana.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 2 VPN
-https://pepsi.abntv.live/hls/4spstream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 3 VPN
-https://pepsi3.abntv.live/hls/psp3.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 4 VPN
-https://pepsi4.abntv.live/hls/psp4.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana World ...
-https://templates.vidova.ai/templates/coming-soon-word-flash-teaser.mp4
-
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Medical HD
 https://phd2hls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Chaina HD
@@ -167,14 +156,16 @@ https://podhls.persiana.live/hls/stream.m3u8
 https://ptravelhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Fight HD
 https://fighthls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Global HD
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Global HD
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Global HD
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Global HD
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 1 VPN
+https://cp11.adabmedia.com/hls2/persiana.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 2 VPN
+https://pepsi.abntv.live/hls/4spstream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 3 VPN
+https://pepsi3.abntv.live/hls/psp3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Sport 4 VPN
+https://pepsi4.abntv.live/hls/psp4.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana World ...
+https://templates.vidova.ai/templates/coming-soon-word-flash-teaser.mp4
 
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/1280px-Telegram_2019_Logo.svg.png" group-title="IRANIAN TV",@ipsatnews
