@@ -19,16 +19,16 @@ http://neorcqds.top:8080/live/7551786474316/f6e1a8abbcb5/53784.ts
 http://neorcqds.top:8080/live/7551786474316/f6e1a8abbcb5/53796.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",4UTV 720P
 http://neorcqds.top:8080/live/7551786474316/f6e1a8abbcb5/53722.ts
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",ITOON 576P
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",UTOON 576P
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",MY TV 576P
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",Hamsafar 576P
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787371.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",4UTV 
+http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787303.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",247BOX TV 576P
+http://line.krishkaz.com:80/live/peterwanke/5F92DC/229951.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",KHANE FILM PLUS 576P
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",KHANE HONARMANDAN 576P
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",HONARMANDAN TV  576P
+http://line.krishkaz.com:80/live/peterwanke/5F92DC/1441692.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه های مستند",CGTN DOCUMENTARY 540P
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master540p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه های مستند",PERSIANA DOCUMENTRY 720P
@@ -109,8 +109,12 @@ http://doubleclicktv.live:80/live/Joel/12345/692005.ts
 http://doubleclicktv.live:80/live/Joel/12345/692003.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM INTRETAI...
 http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787332.ts
-
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM PIXEL FHD
+http://line.krishkaz.com:80/live/peterwanke/5F92DC/1441670.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM MODERN ECONOMEY FHD
+http://line.krishkaz.com:80/live/peterwanke/5F92DC/174624.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM MODERN 24B FHD
+http://line.krishkaz.com:80/live/peterwanke/5F92DC/204497.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Beats HD
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Nostaliga HD
@@ -171,6 +175,29 @@ https://v1psports.arnr.ir/hls/psports3.m3u8
 https://v1psports.arnr.ir/hls/psports4.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana World ...
 https://templates.vidova.ai/templates/coming-soon-word-flash-teaser.mp4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",Hamsafar 576P
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",4U TV 720P
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
 
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/1280px-Telegram_2019_Logo.svg.png" group-title="IRANIAN TV",@ipsatnews
