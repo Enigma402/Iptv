@@ -1159,10 +1159,6 @@ https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/182px-Telegram_2019_Logo.svg.png " group-title="WORLD TV ",@ipsatnews ON TELEGRAM.
 
-
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",Ayaz tv
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",KANAL D
 https://demiroren.daioncdn.net/kanald/kanald_480p.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",STAR TV
@@ -1179,20 +1175,12 @@ https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",VIJ HISTORY
 http://178.124.179.122:8080/HistoryHD/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",NAT GEO WILD RUS
-http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",Bollywood HD
-https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",Minika COCUK 
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",Minika GO 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",A HABER TV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",9xM Bollywood
-https://9xjio.wiseplayout.com/9XM/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",B4U MUSIC
-https://cdn-2.pishow.tv/live/415/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",Aljazeera ENG
 https://live-hls-web-aje-gcp.thehlive.com/AJE/03.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="WORLD TV ",Aljazeera
@@ -2286,44 +2274,80 @@ http://line.krishkaz.com:80/live/peterwanke/5F92DC/174625.ts
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/543220.ts
 #EXTINF:-1 tvg-logo="" group-title="Persian | IRAN",META FILM
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/1516065.ts
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
 
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-#EXTINF:-1 tvg-logo="" group-title="Persian | IRAN", 
-
-
+#EXTINF:-1 tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",Ayaz 
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA MUSIC
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA NOSTAL MUSIC
+https://noshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA Beats MUSUC
+https://raphls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA SONATI 
+https://sonhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA SETMIX
+https://setmixhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PMC MUSIC ROYAL
+https://pmcrohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PMC MUSIC 
+https://pmchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",T2 MUSIC FARSI
+https://t2hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",NAVAHANG FARSI
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",AVANG FARSI
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",URBAN MIX
+https://cloud.tvomix.com/URBANMIX/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",ROMAMTICA MUSIC
+https://live.livestreamtv.ca/romanticotvshow/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",4KURD MUSIC
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",VIVA TV
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",4FUN DANCE
+http://92.114.85.87:8018/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",RTL 102.5 BEST
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",RTL 102.5 MUSIC
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",RTL 102.5 DISCO
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/0Fb4R3k82b5Z/playlist_video.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",RTL 102.5 Bro$sis
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="https://i.ibb.co/pvLQmQK7/itv.png" group-title="𝐌𝐮𝐬𝐢𝐜",24/7MUSIC
+https://str.cantechhub.com/247music/index.m3u8
+#EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="https://i.ibb.co/pvLQmQK7/itv.png" group-title="𝐌𝐮𝐬𝐢𝐜",JAZZ TV
+https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
+#EXTINF:-1 tvg-id="m2oTV.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Radio_m2o_-_Logo_2019.svg/512px-Radio_m2o_-_Logo_2019.svg.png" group-title="𝐌𝐮𝐬𝐢𝐜",m20 TV  
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
+#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",BRIDGE ROCK TV
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-id="NOWRock.uk" tvg-logo="https://i.imgur.com/GuM4GnX.png" group-title="𝐌𝐮𝐬𝐢𝐜",NOW Rock
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CKNOFM.ca" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="𝐌𝐮𝐬𝐢𝐜",Now TV 102.3FM Edmonton (CKNO-FM)
+https://videostream.jpbgdigital.com/NOWTV.m3u8
+#EXTINF:-1 tvg-id="RetroMusicTV.cz" tvg-logo="https://i.imgur.com/pyOjdZs.png" group-title="𝐌𝐮𝐬𝐢𝐜",Retro Music Television
+https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8  
+#EXTINF:-1 tvg-id="V2BEATTV.uk" tvg-logo="https://i.imgur.com/PXGqyLn.png" group-title="𝐌𝐮𝐬𝐢𝐜",V2BEAT 720p
+https://abr.de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 tvg-id="7080TV.it" tvg-logo="https://i.imgur.com/y4kNV3Q.png" group-title="𝐌𝐮𝐬𝐢𝐜",70-80 TV 1080P
+https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
+#EXTINF:-1 tvg-id="88Stereo.cr" tvg-logo="https://i.imgur.com/i3YwORV.png" group-title="𝐌𝐮𝐬𝐢𝐜",88 Stereo 720p
+http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1 tvg-id="ActivaTV.es" tvg-logo="https://i.imgur.com/VCUZKiw.png" group-title="𝐌𝐮𝐬𝐢𝐜",Activa TV
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-id="981PearlFM.sx" tvg-logo="https://i.imgur.com/GY750xh.jpg" group-title="𝐌𝐮𝐬𝐢𝐜",98.1 Pearl FM
+https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
+#EXTINF:-1 tvg-id="ActivaTV.es" tvg-logo="https://i.imgur.com/VCUZKiw.png" group-title="𝐌𝐮𝐬𝐢𝐜",Activa TV
+https://streamtv.mediasector.es/hls/activatv/index.m3u8
+#EXTINF:-1 tvg-id="AtomicAcademyTV.ro" tvg-logo="https://i.imgur.com/ZbrDIbZ.png" group-title="𝐌𝐮𝐬𝐢𝐜",Atomic Academy TV
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1 tvg-id="AtomicTV.ro" tvg-logo="https://i.imgur.com/O4uI0Uy.png" group-title="𝐌𝐮𝐬𝐢𝐜",Atomic TV (360p)
+https://atomic.streamnet.ro/atomictv.m3u8
+#EXTINF:-1 tvg-id="BarazaTVDeepHouse.gr" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="𝐌𝐮𝐬𝐢𝐜",Baraza TV MUSIC
+https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BEATTV.nl" tvg-logo="https://i.imgur.com/egK33Dj.png" group-title="𝐌𝐮𝐬𝐢𝐜",BE@TTV (1080p)
+https://tv.beatfm.nl/live.m3u8
+#EXTINF:-1 tvg-id="BestofDanceTV.ee" tvg-logo="https://www.dancetv.net/img/icons/channels/DTlogo.jpg" group-title="𝐌𝐮𝐬𝐢𝐜",Best of Dance TV 
+https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
