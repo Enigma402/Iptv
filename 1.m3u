@@ -2226,8 +2226,8 @@ http://line.krishkaz.com:80/live/peterwanke/5F92DC/543220.ts
 #EXTINF:-1 tvg-logo="" group-title="Persian | IRAN",META FILM
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/1516065.ts
 
-#EXTINF:-1 tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",Ayaz 
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",Ayaz 480P
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/480p/480p.m3u8
 #EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA MUSIC
 https://musichls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ITVPersianMusic.ir" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",PERSIANA NOSTAL MUSIC
