@@ -2349,7 +2349,11 @@ https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8?ipsatnews85905.m3u
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Movies Music Stingray 474P
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus_474p/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Holidy Scpes
+https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩", Qello Consert
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Urban
+https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Nature Scape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
