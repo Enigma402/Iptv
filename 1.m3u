@@ -113,8 +113,10 @@ http://zerotv.eu:8080/live/ecmYFGhtSc/lKZS5p3trE/787332.ts
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/1441670.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM MODERN ECONOMEY FHD
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/174624.ts
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM MODERN 24B FHD
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM 24B FHD
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/204497.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://myket.ir/app-icon/com.gemgroup.gem.png" group-title="𝐆𝐞𝐦 𝐆𝐫𝐨𝐮𝐩",GEM MOSIC FHD
+http://ms21.148261792.xyz:8080/live/manu@broich/evp8uQMDWH0ydT/180379.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Beats HD
 https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" https://figar.ir/wp-content/uploads/2024/06/000000-Copy.jpg" group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧𝐚 𝐆𝐫𝐨𝐮𝐩",Persiana Nostaliga HD
@@ -2305,8 +2307,6 @@ https://live.livestreamtv.ca/romanticotvshow/playlist.m3u8
 https://4kuhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",VIVA TV
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",4FUN DANCE
-http://92.114.85.87:8018/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",RTL 102.5 BEST
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐌𝐮𝐬𝐢𝐜",RTL 102.5 MUSIC
