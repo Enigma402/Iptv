@@ -2357,3 +2357,31 @@ https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master
 https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Nature Scape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",Mbc Persia 480P
+https://hls.mbcpersia.live/hls/stream_ssd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",Mbc Persia 720P
+https://hls.mbcpersia.live/hls/stream_hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC Persia 1080P
+https://hls.mbcpersia.live/hls/stream_fhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC  AUTO
+https://cdn8.fntvchannel.com/v1/master/02eeb1726c343dc9c30c32e93dee82013e157021/FNTV-CHANNEL_CDN77/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC 1 AUTO
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC 2
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC 3 AUTO
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC 4 AUTO
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",MBC 5 AUTO
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐌𝐛𝐜 𝐆𝐫𝐨𝐮𝐩",
