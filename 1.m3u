@@ -2272,6 +2272,15 @@ https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",BRIDGE ROCK TV
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",BRIDGE TV
+https://stream-msk-14.ott.tricolor.tv:443/dtv/id610_MSKSG-PVR-1--Bridge/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5Nzk1MDE4MCwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MzQ1MzgwLCJzZXNzaW9uX2lkIjoiZWFjNjhhNWYzMDRjY2FhNWFiYThmMjJmYzQzOGQ3NzYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.s5meCYHYKSDq2FDClYsiAQLu3Sr3IzMHu4DBYEJM5vM
+#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",RUS MUSIC BOX GOLD
+https://stream-msk-10.ott.tricolor.tv/dtv/id901_MSKSG-PVR-1--Music_Box_GOLD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5Nzk1MDE4MCwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MzQ1MzgwLCJzZXNzaW9uX2lkIjoiZWFjNjhhNWYzMDRjY2FhNWFiYThmMjJmYzQzOGQ3NzYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.s5meCYHYKSDq2FDClYsiAQLu3Sr3IzMHu4DBYEJM5vM
+#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",RUS MUSIC BOX
+https://stream-msk-10.ott.tricolor.tv/dtv/id892_MSKSG-PVR-1--Russian_Musicbox_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1MjA0MDkwNTk0OTM0NSIsImV4cCI6MTc5Nzk1MDE4MCwiaHdpZCI6ImYxY2I2OGZiZDVjMzI5NTA3ZGQ1ZjE2M2MzMjlkMjYyMDNhYmViZTc0M2YyOTc4ZmYwZDM2ZmRlMmJhMjE0ZGEiLCJsYXN0X3JlcV9kYXRlIjoxNzk3MzQ1MzgwLCJzZXNzaW9uX2lkIjoiZWFjNjhhNWYzMDRjY2FhNWFiYThmMjJmYzQzOGQ3NzYiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.s5meCYHYKSDq2FDClYsiAQLu3Sr3IzMHu4DBYEJM5vM
+#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-logo=" " group-title="𝐌𝐮𝐬𝐢𝐜",BRIDGE ROCK TV
+
+
 #EXTINF:-1 tvg-id="NOWRock.uk" tvg-logo="https://i.imgur.com/GuM4GnX.png" group-title="𝐌𝐮𝐬𝐢𝐜",NOW Rock
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CKNOFM.ca" tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="𝐌𝐮𝐬𝐢𝐜",Now TV 102.3FM Edmonton (CKNO-FM)
