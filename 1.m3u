@@ -258,6 +258,8 @@ https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_0720.m3u8
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist_1080.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png " group-title="IRANIAN TV",VOA PERSIAN Auto
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOA_logo_%28Tricolor%29.svg/1280px-VOA_logo_%28Tricolor%29.svg.png" group-title="IRANIAN TV",VOA PERSIAN 720P Link 2
+https://voaphls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="https://bioact.ir/wp-content/uploads/2026/11/bioact-moj-tv-logo.jpg" tvg-name="" tvg-logo="" group-title="IRANIAN TV",MOJ TV
 https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",FX1 480P
