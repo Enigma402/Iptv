@@ -269,7 +269,7 @@ https://fxhls.wns.live/hls/stream_fhd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",FX1 AUTO
 https://fxhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",SEE TV
-https://arvhls.wns.live/hls/stream.m3u8
+https://seenhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",IRAN FILM
 https://ifilmhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="IRANIAN TV",IRAN COMEDY
