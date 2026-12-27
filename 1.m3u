@@ -207,7 +207,10 @@ http://line.krishkaz.com:80/live/peterwanke/5F92DC/1458300.ts
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/174625.ts
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐍𝐨𝐫𝐭𝐡 𝐓𝐞𝐥𝐞𝐜𝐨𝐦",Ayeneh 1080P
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/174644.ts
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐍𝐨𝐫𝐭𝐡 𝐓𝐞𝐥𝐞𝐜𝐨𝐦",Hodhod 1080p
+http://filex.me:8080/live/1122334455/1122334455/499908.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐍𝐨𝐫𝐭𝐡 𝐓𝐞𝐥𝐞𝐜𝐨𝐦",ICC TV 1080P VPN
+https://iccnt.b-cdn.net/ICC.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐍𝐞𝐰 𝐋𝐢𝐧𝐤",
 
