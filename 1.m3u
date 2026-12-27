@@ -29,6 +29,8 @@ http://line.krishkaz.com:80/live/peterwanke/5F92DC/229951.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه ها با سرور جدید آبانماه ",HONARMANDAN TV  576P
 http://line.krishkaz.com:80/live/peterwanke/5F92DC/1441692.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه های مستند",Stingray nature 480P
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/1751200/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه های مستند",CGTN DOCUMENTARY 540P
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master540p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="شبکه های مستند",PERSIANA DOCUMENTRY 720P
