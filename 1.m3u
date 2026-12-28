@@ -1624,6 +1624,84 @@ https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
 https://tv.beatfm.nl/live.m3u8
 #EXTINF:-1 tvg-id="BestofDanceTV.ee" tvg-logo="https://www.dancetv.net/img/icons/channels/DTlogo.jpg" group-title="𝐌𝐮𝐬𝐢𝐜",Best of Dance TV 
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="CantinaTV.ve" tvg-logo="https://i.imgur.com/JWMk2fP.png" group-title="𝐌𝐮𝐬𝐢𝐜",CMC MUSIC TV 720P
+https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CompanyTV.it" tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="𝐌𝐮𝐬𝐢𝐜",Company TV 720P
+https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
+#EXTINF:-1 tvg-id="DanceFM.cl" tvg-logo="https://i2.paste.pics/ff3e1e1045a1968dcdbcda3824a94eb3.png" group-title="𝐌𝐮𝐬𝐢𝐜",Dance FM (720p)
+https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
+#EXTINF:-1 tvg-id="DanceTVAlgorhythm.ee" tvg-logo="https://www.dancetv.net/img/icons/channels/algorhythm.jpg" group-title="𝐌𝐮𝐬𝐢𝐜",DanceTV Algorhythm 
+https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
+#EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee" tvg-logo="https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png" group-title="𝐌𝐮𝐬𝐢𝐜",DanceTV Deep House District (1080p)
+https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
+#EXTINF:-1 tvg-id="DanceTVHouseFloor.ee" tvg-logo="https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png" group-title="𝐌𝐮𝐬𝐢𝐜",DanceTV House Floor (1080p)
+https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
+#EXTINF:-1 tvg-id="DanceTVTechnoWarehouse.ee" tvg-logo="https://www.lyngsat.com/logo/tv/dd/dance-tv-nl.png" group-title="𝐌𝐮𝐬𝐢𝐜",DanceTV Techno Warehouse (1080p)
+https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
+#EXTINF:-1 tvg-id="DeluxeMusic.de" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="𝐌𝐮𝐬𝐢𝐜",Deluxe Music
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="DeluxeRap.de" tvg-logo="https://i.imgur.com/s3h67hx.png" group-title="𝐌𝐮𝐬𝐢𝐜",Deluxe Rap
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+#EXTINF:-1 tvg-id="MagicTV.bg" tvg-logo="https://i.imgur.com/n7bcrrp.png" group-title="𝐌𝐮𝐬𝐢𝐜",Magic TV 720p
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 tvg-id="POPWorldTV.es" tvg-logo="https://i.imgur.com/LQB6G3s.jpg" group-title="𝐌𝐮𝐬𝐢𝐜",POP World TV (720p)
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+#EXTINF:-1 tvg-id="Power1017FM.aw" tvg-logo="https://i.imgur.com/bkQrXjB.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power 101.7 FM (720p)
+https://vcp11.myplaytv.com/powerfm/powerfm/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerDance.tr" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power Dance (1080p)
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerHitRadio.lt" tvg-logo="https://i.imgur.com/GOlQbfC.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power Hit Radio (576p)
+https://cdnlb.tvplayhome.lt/live/eds/PWR_LTU_Live/GO3_LIVE_HLS/PWR_LTU_Live.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDczNDU2NjEsInBhdGgiOiIvbGl2ZS9lZHMvUFdSX0xUVV9MaXZlL0dPM19MSVZFX0hMUy8iLCJzaXAiOiI3Mi4xMS4xNTcuMTEyIiwiZGV2aWNlX2lkIjoiMCIsInNlc3Npb25faWQiOiIwIiwiY2xpZW50X2lkIjoiMCJ9.oHc5wUgwNPQ-4P7wJy_WvWQh0muFg9Lprhc4STS3cUHi0FI4tAKGdZOOeE-dOhVBHKFUYETmoXSMrrVHOeLC3g
+#EXTINF:-1 tvg-id="PowerLove.tr" tvg-logo="https://i.imgur.com/0RzUswR.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power Love (1080p)
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8 
+#EXTINF:-1 tvg-id="PowerTurkAkustik.tr" tvg-logo="https://i.imgur.com/driabBO.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power Türk Akustik (1080p)
+https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8 
+#EXTINF:-1 tvg-id="PowerTurkSlow.tr" tvg-logo="https://i.imgur.com/tQSoQXW.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power Türk Slow (1080p)
+https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="PowerTurkTaptaze.tr" tvg-logo="https://i.imgur.com/a5nW3HU.png" group-title="𝐌𝐮𝐬𝐢𝐜",Power Türk Taptaze (1080p)
+https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",@𝐢𝐩𝐬𝐚𝐭𝐧𝐞𝐰𝐬
+https://cdn.beathub.ir/2025/album/soundtrack/network/foreign/single/BBC.News.Official.Themes.2025/01%20BBC%20News%20Countdown%2024%20%28Www.BeatHub.Ir%29.mp3
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐈𝐑𝐈𝐁 𝐈𝐑𝐍𝐍 𝐇𝐃
+https://live-aburayhan1108.telewebion.net/ek/irinn/live/720p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐈𝐑𝐈𝐁 𝐈𝐑𝐍𝐍 𝟐 𝐇𝐃
+https://live-aburayhan1108.telewebion.net/ek/irnn2/live/720p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐈𝐫𝐚𝐧 𝐈𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐇𝐃 
+https://live.playstop.me/1816184091/chunklist_b1196000.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐕𝐨𝐚 𝐏𝐞𝐫𝐬𝐢𝐚𝐧 𝐇𝐃
+https://voaphls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐁𝐁𝐂 𝐏𝐄𝐑𝐒𝐈𝐀𝐍 𝐇𝐃
+http://trabzonvip.xyz:8080/play/live.php?mac=00:1A:79:13:59:F5&stream=787410&extension=ts&play_token=RaiHAFqVSd
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐃𝐄𝐉 𝐓𝐕 𝐇𝐃
+https://rdejhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐈𝐫𝐚𝐧 𝐖𝐢𝐫𝐞 𝐇𝐃
+https://irwhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐁𝐁𝐂 𝐖𝐎𝐑𝐋𝐃 𝐍𝐄𝐖𝐒
+http://trabzonvip.xyz:8080/play/live.php?mac=00:1A:79:13:59:F5&stream=867597&extension=ts&play_token=aeEFi8ORc8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐂𝐍𝐍 𝐇𝐃
+http://trabzonvip.xyz:8080/play/live.php?mac=00:1A:79:13:59:F5&stream=867405&extension=ts&play_token=PvL7LUSc21
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐀𝐥𝐣𝐚𝐳𝐞𝐞𝐫𝐚 𝐄𝐍𝐆 𝐇𝐃
+https://live-hls-web-aje-gcp.thehlive.com/AJE/02.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐀 𝐇𝐀𝐁𝐄𝐑  𝐇𝐃
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_720p.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",𝐊𝐔𝐑𝐃 𝐂𝐇𝐀𝐍𝐍𝐄𝐋  𝐇𝐃
+https://kurdchhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐍𝐄𝐖𝐒",
+
+
+
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Classic Rouk
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
