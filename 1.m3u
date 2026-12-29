@@ -1705,11 +1705,11 @@ https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 https://junhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐏𝐄𝐑𝐒𝐈𝐀𝐍𝐀 𝐓𝐄𝐄𝐍 𝐇𝐃
 https://teenhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐆𝐄𝐌 𝐉𝐔𝐍𝐈𝐎𝐑 𝐇𝐃
-
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝗚𝗘𝗠 𝗞𝗜𝗗𝗦 𝗛𝗗
-
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐇𝐎𝐃𝐇𝐎𝐃 𝐇𝐃
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐆𝐄𝐌 𝐉𝐔𝐍𝐈𝐎𝐑 𝐅𝐇𝐃
+http://45.158.184.136:8080/play/live.php?mac=00:1A:79:10:3D:62&stream=787348&extension=ts&play_token=e3K2rJGfcr
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝗚𝗘𝗠 𝗞𝗜𝗗𝗦 𝐅𝐇𝐃
+http://doubleclicktv.live:80/live/Joel/12345/692006.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐇𝐎𝐃𝐇𝐎𝐃 𝐅𝐇𝐃
 http://trabzonvip.xyz:8080/play/live.php?mac=00:1A:79:13:59:F5&stream=787316&extension=ts&play_token=jK5GSBWPp8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐏𝐎𝐎𝐘𝐀 𝐇𝐃
 https://live-aburayhan1111.telewebion.ir/ek/pooya/live/720p/index.m3u8
@@ -1725,9 +1725,10 @@ http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐌𝐈𝐍𝐈𝐊 𝐂𝐎𝐂𝐔𝐊 𝐇𝐃
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",
-
-
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐁𝐎𝐌𝐑𝐀𝐍𝐆 𝐅𝐇𝐃
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="𝐊𝐈𝐃𝐒",𝐂𝐀𝐑𝐓𝐎𝐎𝐍 𝐍𝐄𝐓𝐖𝐎𝐑𝐊 𝐇𝐃
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Classic Rouk
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo=" " group-title="𝐒𝐭𝐢𝐧𝐠𝐫𝐚𝐲 𝐆𝐫𝐨𝐮𝐩",Classic Music
